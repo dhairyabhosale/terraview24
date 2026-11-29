@@ -1,19 +1,19 @@
 {
-  "dispatch_lag_seconds": null,
-  "dispatch_scheduled_for": null,
-  "dispatch_source": null,
+  "dispatch_lag_seconds": 7,
+  "dispatch_scheduled_for": "2026-11-29T01:00:21Z",
+  "dispatch_source": "external-timer",
   "expected_cadence_minutes": 60,
   "first_unassisted_write": "2026-11-06T14:00:40Z",
-  "last_unassisted_write": "2026-11-29T00:55:50Z",
-  "run_number": 616,
+  "last_unassisted_write": "2026-11-29T01:00:28Z",
+  "run_number": 617,
   "source_commit": "c86cb74b46ee",
   "stale_after_minutes": 150,
   "trigger_mode": "external_timer",
-  "triggered_by": "schedule",
+  "triggered_by": "workflow_dispatch",
   "writes_by_trigger": {
-    "external_timer": 538,
+    "external_timer": 539,
     "manual": 1,
     "schedule": 77
   },
-  "written_at": "2026-11-29T00:55:50Z"
+  "written_at": "2026-11-29T01:00:28Z"
 }
